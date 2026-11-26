@@ -119,159 +119,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!114 &90859065 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 91966963148714814, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!1 &145640241
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 145640243}
-  - component: {fileID: 145640244}
-  - component: {fileID: 145640242}
-  m_Layer: 0
-  m_Name: ColorManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &145640242
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 145640241}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: debdc1b4271a13b4a9aab3309df2df38, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorManager
-  ShowTopMostFoldoutHeaderGroup: 1
-  safeColor:
-    UpdateTraits:
-      MinSecondsBetweenUpdates: 0
-      MaxSecondsBetweenUpdates: 0
-    m_InternalValue: 0
-  tiles:
-  - {fileID: 967086959}
-  - {fileID: 2109500820}
-  - {fileID: 1646682137}
-  - {fileID: 420515752}
-  - {fileID: 1500751333}
-  - {fileID: 585608265}
-  - {fileID: 2059411878}
-  - {fileID: 654029470}
-  - {fileID: 1460796886}
-  - {fileID: 569622510}
-  - {fileID: 1377198015}
-  - {fileID: 845708920}
-  - {fileID: 1158046280}
-  - {fileID: 2133951731}
-  - {fileID: 2016539921}
-  - {fileID: 1542204461}
-  - {fileID: 232892530}
-  - {fileID: 701877778}
-  - {fileID: 1876530409}
-  - {fileID: 90859065}
-  - {fileID: 1229831085}
-  - {fileID: 1979947866}
-  - {fileID: 1930952606}
-  - {fileID: 2018283507}
-  - {fileID: 479718077}
-  - {fileID: 2073023449}
-  - {fileID: 2129569735}
-  - {fileID: 1505206545}
-  - {fileID: 1889447752}
-  - {fileID: 849525663}
-  - {fileID: 541244989}
-  - {fileID: 1575500668}
-  - {fileID: 148460779}
-  - {fileID: 1932274637}
-  - {fileID: 182382889}
-  colorMaterials:
-  - {fileID: 2100000, guid: 67818e7c1344ef241b3ceae8d14291fc, type: 2}
-  - {fileID: 2100000, guid: 49a5725e764d07b4ab3274a419d0fedc, type: 2}
-  - {fileID: 2100000, guid: a9be609cb66963d479b1492212c52d46, type: 2}
-  - {fileID: 2100000, guid: deec55431f5fa244ba4924adf86ce54b, type: 2}
-  - {fileID: 2100000, guid: 9becb35f45dd3d143860e2d1c0cde4bc, type: 2}
---- !u!4 &145640243
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 145640241}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &145640244
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 145640241}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d5a57f767e5e46a458fc5d3c628d0cbb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.Netcode.Runtime::Unity.Netcode.NetworkObject
-  GlobalObjectIdHash: 1610696072
-  InScenePlacedSourceGlobalObjectIdHash: 0
-  m_InScenePlacedDisabledByDefault: 0
-  DeferredDespawnTick: 0
-  Ownership: 1
-  AlwaysReplicateAsRoot: 0
-  SynchronizeTransform: 1
-  m_InScenePlaced: 1
-  ActiveSceneSynchronization: 0
-  SceneMigrationSynchronization: 0
-  SpawnWithObservers: 1
-  DontDestroyWithOwner: 0
-  AutoObjectParentSync: 1
-  SyncOwnerTransformWhenParented: 1
-  AllowOwnerToParent: 0
---- !u!114 &148460779 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5676240808991588154, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &182382889 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7055668225046296978, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
 --- !u!1 &203844586
 GameObject:
   m_ObjectHideFlags: 0
@@ -399,116 +246,85 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
---- !u!114 &232892530 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3522067723871626351, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
+--- !u!1 &238449631
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 238449634}
+  - component: {fileID: 238449633}
+  - component: {fileID: 238449632}
+  m_Layer: 0
+  m_Name: EventSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &238449632
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 238449631}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
+  m_Script: {fileID: 11500000, guid: 01614664b831546d2ae94a42149d80ac, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &420515752 stripped
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.UI.InputSystemUIInputModule
+  m_SendPointerHoverToParent: 1
+  m_MoveRepeatDelay: 0.5
+  m_MoveRepeatRate: 0.1
+  m_XRTrackingOrigin: {fileID: 0}
+  m_ActionsAsset: {fileID: -944628639613478452, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_PointAction: {fileID: -1654692200621890270, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_MoveAction: {fileID: -8784545083839296357, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_SubmitAction: {fileID: 392368643174621059, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_CancelAction: {fileID: 7727032971491509709, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_LeftClickAction: {fileID: 3001919216989983466, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_MiddleClickAction: {fileID: -2185481485913320682, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_RightClickAction: {fileID: -4090225696740746782, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_ScrollWheelAction: {fileID: 6240969308177333660, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_TrackedDevicePositionAction: {fileID: 6564999863303420839, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_TrackedDeviceOrientationAction: {fileID: 7970375526676320489, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_DeselectOnBackgroundClick: 1
+  m_PointerBehavior: 0
+  m_CursorLockBehavior: 0
+  m_ScrollDeltaPerTick: 6
+--- !u!114 &238449633
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1193551286932716305, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 238449631}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
+  m_Script: {fileID: 11500000, guid: 76c392e42b5098c458856cdf6ecaaaa1, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &479718077 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 983441143372925448, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.EventSystems.EventSystem
+  m_FirstSelected: {fileID: 0}
+  m_sendNavigationEvents: 1
+  m_DragThreshold: 10
+--- !u!4 &238449634
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &541244989 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8274114352636407178, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &569622510 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4416998376831884645, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &585608265 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6950025944150041229, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &654029470 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1642955963513574148, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &701877778 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4527413765070302369, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &845708920 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3152112857728020274, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &849525663 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8821524130479162844, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
+  m_GameObject: {fileID: 238449631}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &961739749
 GameObject:
   m_ObjectHideFlags: 0
@@ -646,17 +462,52 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 60, y: 0, z: 0}
---- !u!114 &967086959 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2610779486173838848, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
+--- !u!1 &1022446049
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1022446051}
+  - component: {fileID: 1022446050}
+  m_Layer: 0
+  m_Name: ColorManagerSpawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1022446050
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1022446049}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
+  m_Script: {fileID: 11500000, guid: 8d0fb14a76b84584eb94f9f1d1e250bd, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
+  m_EditorClassIdentifier: Assembly-CSharp::ColorManagerSpawner
+  ShowTopMostFoldoutHeaderGroup: 1
+  colorManagerPrefab: {fileID: 17183450472924713, guid: 6ae1f3fb6a5bab24ba41c7ea08108d42, type: 3}
+--- !u!4 &1022446051
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1022446049}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1029490678
 GameObject:
   m_ObjectHideFlags: 0
@@ -705,28 +556,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1158046280 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1675837684350551050, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &1229831085 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5612995195658711795, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
 --- !u!1001 &1373027890
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -782,217 +611,29 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8920991314512066046, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1373027892}
   m_SourcePrefab: {fileID: 100100000, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
---- !u!114 &1377198015 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7001909704611009082, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
+--- !u!1 &1373027891 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8920991314512066046, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
   m_PrefabInstance: {fileID: 1373027890}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &1460796886 stripped
+--- !u!114 &1373027892
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5391497148851739350, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 1373027891}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
+  m_Script: {fileID: 11500000, guid: e2e3dbddc9169454ba752cf6da8fd097, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &1500751333 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 9076194443984319664, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &1505206545 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7947107286548065018, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &1542204461 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 753794181152261431, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &1575500668 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6584023079796128365, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &1646682137 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5217822594774781654, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &1876530409 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1583068022952971666, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &1889447752 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8056482989277743796, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &1930952606 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6485020189100787842, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &1932274637 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1545787187203618100, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &1979947866 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3397256251173558834, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &2016539921 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1944816288235440633, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &2018283507 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1790741549384919796, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &2059411878 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 658407037400554994, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &2073023449 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2298179376796661457, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &2109500820 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6321403615475334145, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &2129569735 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 774185711279645436, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
---- !u!114 &2133951731 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5429536910608759375, guid: c3cf55f90634caa4080920ef9409bca4, type: 3}
-  m_PrefabInstance: {fileID: 1373027890}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b7ccd941593aad47ba5358aa8d65c5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColorTile
+  m_EditorClassIdentifier: Assembly-CSharp::TileGrid
+  Tiles: []
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1000,5 +641,6 @@ SceneRoots:
   - {fileID: 961739753}
   - {fileID: 203844589}
   - {fileID: 1029490680}
-  - {fileID: 145640243}
   - {fileID: 1373027890}
+  - {fileID: 1022446051}
+  - {fileID: 238449634}

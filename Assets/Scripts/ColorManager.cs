@@ -2,6 +2,7 @@ using UnityEngine;
 using Unity.Netcode;
 using System.Collections.Generic;
 using System.Linq;
+using TMPro;
 
 public enum TileColor
 {
@@ -14,7 +15,7 @@ public class ColorManager : NetworkBehaviour
     public NetworkVariable<TileColor> safeColor = new NetworkVariable<TileColor>();
 
     //Todos los tiles del escenario
-    [SerializeField] private ColorTile[] tiles;
+    [SerializeField] private List<ColorTile> tiles;
 
     //Materiales para los colores de los tiles
     [SerializeField] private Material[] colorMaterials;
@@ -23,13 +24,23 @@ public class ColorManager : NetworkBehaviour
     //Así nos aseguramos de que salga la misma cantidad de tiles de cada color
     private Dictionary<TileColor, int> availableColors = new();
 
+    [Header("UI")]
+    [SerializeField] private TMP_Text safeColorTxt;
+
     private void Start()
     {
+        //Buscar el grid con todos los tiles y guardarlos
+        TileGrid grid = FindFirstObjectByType<TileGrid>();
+        //Guardar todos los tiles que tenga el grid
+        tiles = new List<ColorTile>(grid.Tiles);
+
         //Añadir al diccionario todos los colores y la cantidad de tiles que habrá de cada color (7)
         for (int i = 0; i < 5; i++)
         {
             availableColors.Add((TileColor)i, 7);
         }
+
+        safeColor.OnValueChanged += UpdateSafeColor;
     }
 
     private void Update()
@@ -57,7 +68,7 @@ public class ColorManager : NetworkBehaviour
     void RandomizeColors()
     {
         //Crear un array con todos los colores aleatorios que se irán generando
-        TileColor[] randomColors = new TileColor[tiles.Length];
+        TileColor[] randomColors = new TileColor[tiles.Count];
 
         //Rellenar el array con colores aleatorios
         for (int i = 0; i < randomColors.Length; i++)
@@ -77,7 +88,7 @@ public class ColorManager : NetworkBehaviour
         int materialIndex = 0;
 
         //Asignar a cada tile su color correspondiente calculado por el server
-        for (int i = 0; i < tiles.Length; i++)
+        for (int i = 0; i < tiles.Count; i++)
         {
             randomColor = randomColors[i];
             //Calcular el índice del array de materiales para este color
@@ -96,5 +107,12 @@ public class ColorManager : NetworkBehaviour
             availableColors.Remove(chosenColor);
         }
         return chosenColor;
+    }
+
+    void UpdateSafeColor(TileColor oldColor, TileColor newColor)
+    {
+        //Actualizar el nombre y el color del texto
+        safeColorTxt.text = newColor.ToString();
+        safeColorTxt.color = colorMaterials[(int)newColor].color;
     }
 }
