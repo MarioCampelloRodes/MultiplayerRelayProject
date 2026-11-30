@@ -24,6 +24,9 @@ public class ColorManager : NetworkBehaviour
     //Así nos aseguramos de que salga la misma cantidad de tiles de cada color
     private Dictionary<TileColor, int> availableColors = new();
 
+    //El último color seguro que haya salido, para que nunca se repitan dos colores seguidos
+    private TileColor lastSafeColor;
+
     [Header("UI")]
     [SerializeField] private TMP_Text safeColorTxt;
 
@@ -56,13 +59,29 @@ public class ColorManager : NetworkBehaviour
         if (Input.GetKeyDown(KeyCode.R))
         {
             RandomizeColors();
-        } 
+        }
+
+        if (Input.GetKeyDown(KeyCode.F))
+        {
+            FallTilesRpc();
+        }
     }
 
     //Devuelve un color aleatorio de los 5 posibles
     public TileColor RandomColor()
     {
-        return (TileColor)Random.Range(0, 5);
+        //Guardar el color actual como último color elegido
+        lastSafeColor = safeColor.Value;
+
+        TileColor randomColor = (TileColor)Random.Range(0, 5);
+
+        //Si repite el mismo color que antes, lo vuelve a randomizar
+        while(randomColor == lastSafeColor)
+        {
+            randomColor = (TileColor)Random.Range(0, 5);
+        }
+
+        return randomColor;
     }
 
     void RandomizeColors()
@@ -114,5 +133,19 @@ public class ColorManager : NetworkBehaviour
         //Actualizar el nombre y el color del texto
         safeColorTxt.text = newColor.ToString();
         safeColorTxt.color = colorMaterials[(int)newColor].color;
+    }
+
+    [Rpc(SendTo.Everyone)]
+    void FallTilesRpc()
+    {
+        //Mirar todas las tiles y tirar las que sean de un color NO seguro
+        foreach (ColorTile tile in tiles)
+        {
+            //Cada Tile que no tenga un color seguro se cae
+            if(tile.assignedColor != safeColor.Value)
+            {
+                tile.Fall();
+            }
+        }
     }
 }
