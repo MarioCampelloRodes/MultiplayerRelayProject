@@ -3,16 +3,16 @@ using System.Collections.Generic;
 using Unity.Netcode;
 using TMPro;
 
-public class GameManager : MonoBehaviour
+public class GameManager : NetworkBehaviour
 {
-    //Lista con todos los jugadores que estÈn activos en la partida
+    //Lista con todos los jugadores que est√©n activos en la partida
     [SerializeField] private List<BasicNetworkPlayer> remainingPlayers = new();
     [SerializeField] private Canvas endScreenCanvas;
     [SerializeField] private TMP_Text endGameTxt;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+
     void Start()
     {
-        //Desactivarlo al inicio por si acaso
+        //desactivarlo al inicio por si acaso
         endScreenCanvas.enabled = false;
     }
 
@@ -29,9 +29,23 @@ public class GameManager : MonoBehaviour
         if(remainingPlayers.Contains(player) == true)
         {
             remainingPlayers.Remove(player);
-            //cada vez que elimina un jugador, comprueba cu·ntos quedan
+            //cada vez que elimina un jugador, comprueba cu√°ntos quedan
             CheckRemainingPlayers();
+            //avisa de que se ha elimimado a un jugador
+            PlayerEliminatedRpc(player.OwnerClientId);
         }
+    }
+
+    [Rpc(SendTo.Everyone)]
+    void PlayerEliminatedRpc(ulong playerID)
+    {
+        //acceder al objeto del cliente con la ID del jugador eliminado
+        NetworkObject playerObject = NetworkManager.ConnectedClients[playerID].PlayerObject;
+        //guardar el nombre del jugador que ha sido eliminado
+        string playerName = playerObject.GetComponent<BasicNetworkPlayer>().NickName.Value.ToString();
+        //desactivar el objeto para que est√© quietecito
+        playerObject.gameObject.SetActive(false);
+        Debug.Log($"SA MATAO {playerName} !!!!!");
     }
 
     void CheckRemainingPlayers()
@@ -39,12 +53,24 @@ public class GameManager : MonoBehaviour
         //Si queda exactamente un jugador, ese ha ganado
         if(remainingPlayers.Count == 1)
         {
-
+            EndGameRpc(remainingPlayers[0].OwnerClientId);
         }
         //Si no queda ninguno, no ha ganado nadie :(
         else if(remainingPlayers.Count <= 0)
         {
 
+        }
+    }
+
+    [Rpc(SendTo.Everyone)]
+    void EndGameRpc(ulong winnerID)
+    {
+        //Si la ID del ganador coincide con la de nuestro jugador, hemos ganado :D
+        if(winnerID == NetworkManager.Singleton.LocalClientId)
+        {
+            endScreenCanvas.enabled = true;
+            endGameTxt.text = "WINNER WINNER CHICKEN DINNER";
+            endGameTxt.color = Color.greenYellow;
         }
     }
 
@@ -59,16 +85,14 @@ public class GameManager : MonoBehaviour
             {
                 EliminatePlayer(player);
             }
-
-            //Si el objeto que se ha caÌdo lo controlamos, es que hemos perdido PRINGAOOO
+            //Si el objeto que se ha ca√≠do lo controlamos, somos mal√≠simos y hemos perdido :(
             if (player.IsOwner == true)
             {
                 Lose(player);
             }
-            //Sistema infalible anti-cheat ;)
-            player.gameObject.SetActive(false);
         }
     }
+
 
     void Lose(BasicNetworkPlayer player)
     {

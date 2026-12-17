@@ -160,6 +160,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NetPlayerInfo
   ShowTopMostFoldoutHeaderGroup: 1
+  NickName:
+    UpdateTraits:
+      MinSecondsBetweenUpdates: 0
+      MaxSecondsBetweenUpdates: 0
+    m_InternalValue: 
 --- !u!114 &2739570232664692501
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -174,6 +179,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   ShowTopMostFoldoutHeaderGroup: 1
   moveSpeed: 6
+  jumpForce: 4
+  numberOfJumps: 3
 --- !u!54 &1363128133513976923
 Rigidbody:
   m_ObjectHideFlags: 0

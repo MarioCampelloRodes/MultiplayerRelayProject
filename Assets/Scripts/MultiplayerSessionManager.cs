@@ -27,6 +27,18 @@ public class MultiplayerSessionManager : MonoBehaviour
         initializationTask = InitializeServices();
     }
 
+    public void ChangeNickName(string nickName)
+    {
+        if(NetworkManager.Singleton.LocalClient != null)
+        {
+            //Acceder al componente BasicNetworkPlayer de nuestro objeto local
+            BasicNetworkPlayer player = NetworkManager.Singleton.LocalClient.PlayerObject.GetComponent<BasicNetworkPlayer>();
+
+            //Actualizar el nombre de usuario
+            player.NickName.Value = new Unity.Collections.FixedString32Bytes(nickName);
+        }
+    }
+
     private async Task InitializeServices()
     {
         try

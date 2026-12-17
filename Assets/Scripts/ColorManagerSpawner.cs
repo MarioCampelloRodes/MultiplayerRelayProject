@@ -4,6 +4,7 @@ using UnityEngine;
 public class ColorManagerSpawner : NetworkBehaviour
 {
     [SerializeField] private NetworkObject colorManagerPrefab;
+    [SerializeField] private NetworkObject gameManagerPrefab;
 
     private void Start()
     {
@@ -12,5 +13,9 @@ public class ColorManagerSpawner : NetworkBehaviour
         NetworkObject colorManager = Instantiate(colorManagerPrefab);
 
         colorManager.Spawn();
+
+        NetworkObject gameManager = Instantiate(gameManagerPrefab);
+
+        gameManager.Spawn();
     }
 }
