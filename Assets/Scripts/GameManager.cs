@@ -46,6 +46,12 @@ public class GameManager : NetworkBehaviour
         //desactivar el objeto para que esté quietecito
         playerObject.gameObject.SetActive(false);
         Debug.Log($"SA MATAO {playerName} !!!!!");
+
+        //Si el el jugador eliminado es el local, muestra la pantalla de derrota
+        if (playerObject.OwnerClientId == NetworkManager.LocalClientId)
+        {
+            Lose(playerObject.GetComponent<BasicNetworkPlayer>());
+        }
     }
 
     void CheckRemainingPlayers()
@@ -81,14 +87,9 @@ public class GameManager : NetworkBehaviour
         if (other.TryGetComponent(out BasicNetworkPlayer player))
         {
             //Si es el servidor, gestiona la lista de jugadores que quedan
-            if(NetworkManager.Singleton.IsServer == true)
+            if (NetworkManager.Singleton.IsServer == true)
             {
                 EliminatePlayer(player);
-            }
-            //Si el objeto que se ha caído lo controlamos, somos malísimos y hemos perdido :(
-            if (player.IsOwner == true)
-            {
-                Lose(player);
             }
         }
     }

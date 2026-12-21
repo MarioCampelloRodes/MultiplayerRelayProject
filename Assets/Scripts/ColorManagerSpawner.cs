@@ -14,7 +14,7 @@ public class ColorManagerSpawner : NetworkBehaviour
 
         colorManager.Spawn();
 
-        NetworkObject gameManager = Instantiate(gameManagerPrefab);
+        NetworkObject gameManager = Instantiate(gameManagerPrefab, gameManagerPrefab.transform.position, Quaternion.identity);
 
         gameManager.Spawn();
     }
